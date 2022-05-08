@@ -1,0 +1,21 @@
+{
+  "name": "xin/auth",
+  "type": "library",
+  "description": "应用程序为其用户提供了一种通过应用程序进行身份验证和登录的方法",
+  "authors": [
+    {
+      "name": "晋",
+      "email": "657306123@qq.com"
+    }
+  ],
+  "license":"Apache-2.0",
+  "require": {
+    "php": ">=7.1.9",
+    "xin/support": "^1.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Xin\\Auth\\": "src/"
+    }
+  }
+}
