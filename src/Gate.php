@@ -1,20 +1,17 @@
 <?php
+
 namespace Xin\Auth;
 
 use Psr\Container\ContainerInterface;
 use Xin\Auth\Contracts\Gate as GateContract;
+use Xin\Auth\Exceptions\AuthorizationException;
+use Xin\Capsule\WithContainer;
 use Xin\Support\Arr;
 use Xin\Support\Str;
 
 class Gate implements GateContract
 {
-
-	/**
-	 * 容器实例
-	 *
-	 * @var \Psr\Container\ContainerInterface
-	 */
-	protected $container;
+	use WithContainer;
 
 	/**
 	 * 用户解析解决器
@@ -81,7 +78,7 @@ class Gate implements GateContract
 								array              $policies = [], array $beforeCallbacks = [], array $afterCallbacks = [],
 								callable           $guessPolicyNamesUsingCallback = null)
 	{
-		$this->container = $container;
+		$this->setContainer($container);
 		$this->userResolver = $userResolver;
 		$this->abilities = $abilities;
 		$this->policies = $policies;
@@ -272,13 +269,13 @@ class Gate implements GateContract
 	{
 		try {
 			$reflection = new \ReflectionClass($class);
-			$method = $reflection->getMethod($method);
+			$reflectionMethod = $reflection->getMethod($method);
 		} catch (\Exception $e) {
 			return false;
 		}
 
-		if ($method) {
-			$parameters = $method->getParameters();
+		if ($reflectionMethod) {
+			$parameters = $reflectionMethod->getParameters();
 
 			return isset($parameters[0]) && $this->parameterAllowsGuests($parameters[0]);
 		}

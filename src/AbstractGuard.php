@@ -112,7 +112,11 @@ abstract class AbstractGuard implements GuardContract
 			$this->preCheck($this->user, $verifyType);
 		}
 
-		return empty($field) ? $this->user : (isset($this->user[$field]) ? $this->user[$field] : $default);
+		if (empty($field)) {
+			return $this->user;
+		}
+
+		return isset($this->user[$field]) ? $this->user[$field] : $default;
 	}
 
 	/**

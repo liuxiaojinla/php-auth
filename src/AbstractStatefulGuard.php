@@ -88,7 +88,7 @@ abstract class AbstractStatefulGuard extends AbstractGuard implements StatefulGu
 		}
 
 		if (is_callable($preCheckCallback)) {
-			call_user_func($preCheckCallback, $user);
+			$preCheckCallback($user);
 		}
 
 		return $this->login($user);
@@ -108,7 +108,7 @@ abstract class AbstractStatefulGuard extends AbstractGuard implements StatefulGu
 		$user = $this->provider->getByCredentials($credentials);
 		if (empty($user)) {
 			if (is_callable($notExistCallback)) {
-				$user = call_user_func($notExistCallback, $credentials);
+				$user = $notExistCallback($credentials);
 			} else {
 				throw new LoginException("用户不存在！", 40402);
 			}
