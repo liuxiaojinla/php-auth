@@ -1,13 +1,8 @@
 <?php
-/**
- * Talents come from diligence, and knowledge is gained by accumulation.
- *
- * @author: 晋<657306123@qq.com>
- */
+namespace Xin\Auth;
 
-namespace Xin\Auth\Access\Rule;
-
-use Xin\Auth\Auth\Access\AuthenticRule as AuthenticRuleContract;
+use Xin\Auth\Contracts\AuthenticRule as AuthenticRuleContract;
+use Xin\Auth\Exceptions\AuthenticRuleException;
 
 class AuthenticRule implements AuthenticRuleContract
 {
@@ -17,21 +12,21 @@ class AuthenticRule implements AuthenticRuleContract
 	 *
 	 * @var string
 	 */
-	private $scheme = "";
+	protected $scheme;
 
 	/**
 	 * 规则实体
 	 *
 	 * @var string
 	 */
-	private $rule = '';
+	protected $rule;
 
 	/**
 	 * 规则参数
 	 *
 	 * @var array
 	 */
-	private $options = [];
+	protected $options;
 
 	/**
 	 * AuthenticRule constructor.
@@ -52,7 +47,7 @@ class AuthenticRule implements AuthenticRuleContract
 	 *
 	 * @param string $fullRule
 	 * @return static
-	 * @throws \Xin\Auth\Rule\AuthenticRuleException
+	 * @throws \Xin\Auth\Exceptions\AuthenticRuleException
 	 */
 	public static function parse($fullRule)
 	{

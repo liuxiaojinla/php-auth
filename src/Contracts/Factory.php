@@ -1,15 +1,8 @@
 <?php
-/**
- * Talents come from diligence, and knowledge is gained by accumulation.
- *
- * @author: 晋<657306123@qq.com>
- */
 
-namespace Xin\Auth\Auth;
+namespace Xin\Auth\Contracts;
 
-/**
- * Interface Factory
- */
+
 interface Factory
 {
 
@@ -17,7 +10,7 @@ interface Factory
 	 * 尝试从本地缓存获取守卫者
 	 *
 	 * @param string|null $name
-	 * @return \Xin\Auth\Auth\Guard|\Xin\Auth\Auth\StatefulGuard
+	 * @return \Xin\Auth\Contracts\Guard|\Xin\Auth\Contracts\StatefulGuard
 	 */
 	public function guard($name = null);
 
@@ -25,7 +18,7 @@ interface Factory
 	 * 选择一个默认的守卫者
 	 *
 	 * @param string $name
-	 * @return \Xin\Auth\Auth\Guard|\Xin\Auth\Auth\StatefulGuard
+	 * @return void
 	 */
 	public function shouldUse($name);
 

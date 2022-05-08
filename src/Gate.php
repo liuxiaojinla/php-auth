@@ -1,14 +1,8 @@
 <?php
-/**
- * Talents come from diligence, and knowledge is gained by accumulation.
- *
- * @author: 晋<657306123@qq.com>
- */
-
-namespace Xin\Auth\Access;
+namespace Xin\Auth;
 
 use Psr\Container\ContainerInterface;
-use Xin\Auth\Auth\Access\Gate as GateContract;
+use Xin\Auth\Contracts\Gate as GateContract;
 use Xin\Support\Arr;
 use Xin\Support\Str;
 

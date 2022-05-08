@@ -1,16 +1,10 @@
 <?php
-/**
- * Talents come from diligence, and knowledge is gained by accumulation.
- *
- * @author: 晋<657306123@qq.com>
- */
-
 namespace Xin\Auth;
 
 use Closure;
 use InvalidArgumentException;
-use Xin\Auth\Auth\Factory as FactoryContract;
-use Xin\Auth\Auth\Guard as GuardContract;
+use Xin\Auth\Contracts\Factory as FactoryContract;
+use Xin\Auth\Contracts\Guard as GuardContract;
 
 /**
  * Class AuthManager
@@ -220,7 +214,7 @@ class AuthManager implements FactoryContract
 	 * 解决给定守卫者
 	 *
 	 * @param string $name
-	 * @return \Xin\Auth\Auth\Guard
+	 * @return \Xin\Auth\Contracts\Guard
 	 * @throws \InvalidArgumentException
 	 */
 	protected function resolve($name)
@@ -264,7 +258,7 @@ class AuthManager implements FactoryContract
 	 * 创建用户提供者
 	 *
 	 * @param string|null $provider
-	 * @return \Xin\Auth\Auth\UserProvider
+	 * @return \Xin\Auth\Contracts\UserProvider
 	 */
 	public function createUserProvider($provider = null)
 	{

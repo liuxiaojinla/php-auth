@@ -1,13 +1,7 @@
 <?php
-/**
- * Talents come from diligence, and knowledge is gained by accumulation.
- *
- * @author: 晋<657306123@qq.com>
- */
-
 namespace Xin\Auth;
 
-use Xin\Auth\Auth\StatefulGuard as StatefulGuardContract;
+use Xin\Auth\Contracts\StatefulGuard as StatefulGuardContract;
 
 abstract class AbstractStatefulGuard extends AbstractGuard implements StatefulGuardContract
 {

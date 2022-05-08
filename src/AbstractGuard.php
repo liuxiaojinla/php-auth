@@ -7,9 +7,9 @@
 
 namespace Xin\Auth;
 
-use Xin\Auth\Auth\AuthVerifyType;
-use Xin\Auth\Auth\Guard as GuardContract;
-use Xin\Auth\Auth\UserProvider as UserProviderContract;
+use Xin\Auth\Contracts\AuthVerifyType;
+use Xin\Auth\Contracts\Guard as GuardContract;
+use Xin\Auth\Contracts\UserProvider as UserProviderContract;
 
 abstract class AbstractGuard implements GuardContract
 {
@@ -158,7 +158,7 @@ abstract class AbstractGuard implements GuardContract
 	/**
 	 * 获取用户提供者
 	 *
-	 * @return \Xin\Auth\Auth\UserProvider|null
+	 * @return \Xin\Auth\Contracts\UserProvider|null
 	 */
 	public function getProvider()
 	{

@@ -1,9 +1,6 @@
 <?php
-/**
- * I know no such things as genius,it is nothing but labor and diligence.
- */
 
-namespace Xin\Auth\Auth;
+namespace Xin\Auth\Contracts;
 
 interface Guard
 {

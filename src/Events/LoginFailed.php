@@ -1,9 +1,4 @@
 <?php
-/**
- * Talents come from diligence, and knowledge is gained by accumulation.
- *
- * @author: 晋<657306123@qq.com>
- */
 
 namespace Xin\Auth\Events;
 
@@ -13,7 +8,7 @@ class LoginFailed
 	/**
 	 * The authentication guard name.
 	 *
-	 * @var \Xin\Auth\Auth\Guard
+	 * @var \Xin\Auth\Contracts\Guard
 	 */
 	public $guard;
 
@@ -39,7 +34,7 @@ class LoginFailed
 	/**
 	 * Create a new event instance.
 	 *
-	 * @param \Xin\Auth\Auth\Guard $guard
+	 * @param \Xin\Auth\Contracts\Guard $guard
 	 * @param mixed $user
 	 * @param array $credentials
 	 * @return void

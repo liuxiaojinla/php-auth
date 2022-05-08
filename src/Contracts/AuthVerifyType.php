@@ -1,11 +1,6 @@
 <?php
-/**
- * Talents come from diligence, and knowledge is gained by accumulation.
- *
- * @author: 晋<657306123@qq.com>
- */
 
-namespace Xin\Auth\Auth;
+namespace Xin\Auth\Contracts;
 
 interface AuthVerifyType
 {
@@ -13,11 +8,11 @@ interface AuthVerifyType
 	/**
 	 * 不验证
 	 */
-	const NOT = 0;
+	public const NOT = 0;
 
 	/**
 	 * 验证基础信息
 	 */
-	const BASE = 1;
+	public const BASE = 1;
 
 }
