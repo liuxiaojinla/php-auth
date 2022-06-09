@@ -1,5 +1,6 @@
 <?php
-namespace Xin\Auth;
+
+namespace Xin\Auth\Guards;
 
 use Xin\Auth\Contracts\StatefulGuard as StatefulGuardContract;
 

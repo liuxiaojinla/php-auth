@@ -1,5 +1,8 @@
 <?php
-namespace Xin\Auth;
+
+namespace Xin\Auth\AuthenticRules;
+
+use Xin\Auth\AuthenticRule;
 
 class MenuAuthenticRule extends AuthenticRule
 {

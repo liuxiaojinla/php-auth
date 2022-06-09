@@ -3,7 +3,7 @@
 namespace Xin\Auth\ThinkPHP\Guards;
 
 use think\Container;
-use Xin\Auth\AbstractStatefulGuard;
+use Xin\Auth\Guards\AbstractStatefulGuard;
 use Xin\Contracts\Auth\UserProvider as UserProviderContract;
 
 class SessionTokenGuard extends AbstractStatefulGuard

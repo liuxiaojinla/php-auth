@@ -1,6 +1,6 @@
 <?php
 
-namespace Xin\Auth;
+namespace Xin\Auth\Guards;
 
 use Xin\Auth\Contracts\AuthVerifyType;
 use Xin\Auth\Contracts\Guard as GuardContract;

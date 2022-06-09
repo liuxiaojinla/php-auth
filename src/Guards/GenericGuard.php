@@ -1,9 +1,7 @@
 <?php
-namespace Xin\Auth;
 
-/**
- * Class GenericGuard
- */
+namespace Xin\Auth\Guards;
+
 class GenericGuard extends AbstractGuard
 {
 
