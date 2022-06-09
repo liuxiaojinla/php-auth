@@ -3,7 +3,7 @@
 namespace Xin\Auth\ThinkPHP\Providers;
 
 use think\Db;
-use Xin\Contracts\Auth\UserProvider as UserProviderContract;
+use Xin\Auth\Contracts\UserProvider as UserProviderContract;
 
 class DatabaseUserProvider implements UserProviderContract
 {

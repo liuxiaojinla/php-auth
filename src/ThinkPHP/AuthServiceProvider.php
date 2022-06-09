@@ -4,12 +4,17 @@ namespace Xin\Auth\ThinkPHP;
 
 use think\App;
 use think\Service;
-use Xin\Auth\Access\Gate;
 use Xin\Auth\AuthManager;
-use Xin\Contracts\Auth\Access\Gate as GateContract;
-use Xin\Contracts\Auth\Factory as AuthFactory;
-use Xin\Contracts\Auth\UserProvider as UserProviderContract;
-use Xin\ThinkPHP\Auth\Access\CheckForRoute;
+use Xin\Auth\Contracts\Factory as AuthFactory;
+use Xin\Auth\Contracts\Gate as GateContract;
+use Xin\Auth\Contracts\UserProvider as UserProviderContract;
+use Xin\Auth\Gate;
+use Xin\Auth\ThinkPHP\Access\CheckForRoute;
+use Xin\Auth\ThinkPHP\Guards\SessionGuard;
+use Xin\Auth\ThinkPHP\Guards\SessionTokenGuard;
+use Xin\Auth\ThinkPHP\Guards\TokenGuard;
+use Xin\Auth\ThinkPHP\Providers\DatabaseUserProvider;
+use Xin\Auth\ThinkPHP\Providers\ModelUserProvider;
 
 class AuthServiceProvider extends Service
 {

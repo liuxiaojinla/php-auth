@@ -4,7 +4,7 @@ namespace Xin\Auth\ThinkPHP\Guards;
 
 use think\Container;
 use Xin\Auth\Guards\AbstractStatefulGuard;
-use Xin\Contracts\Auth\UserProvider as UserProviderContract;
+use Xin\Auth\Contracts\UserProvider as UserProviderContract;
 
 /**
  * Class TokenUser

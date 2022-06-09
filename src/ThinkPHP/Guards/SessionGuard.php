@@ -4,7 +4,7 @@ namespace Xin\Auth\ThinkPHP\Guards;
 
 use think\Container;
 use Xin\Auth\Guards\AbstractStatefulGuard;
-use Xin\Contracts\Auth\UserProvider as UserProviderContract;
+use Xin\Auth\Contracts\UserProvider as UserProviderContract;
 
 class SessionGuard extends AbstractStatefulGuard
 {
@@ -36,7 +36,7 @@ class SessionGuard extends AbstractStatefulGuard
 	 *
 	 * @param string $name
 	 * @param array $config
-	 * @param \Xin\Contracts\Auth\UserProvider $provider
+	 * @param \Xin\Auth\Contracts\UserProvider $provider
 	 */
 	public function __construct($name, array $config, UserProviderContract $provider)
 	{

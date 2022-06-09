@@ -25,7 +25,7 @@
   "extra": {
     "think": {
       "services": [
-        "Xin\\ThinkPHP\\Auth\\AuthServiceProvider"
+        "Xin\\Auth\\ThinkPHP\\AuthServiceProvider"
       ],
       "config": {
         "auth": "config.php"

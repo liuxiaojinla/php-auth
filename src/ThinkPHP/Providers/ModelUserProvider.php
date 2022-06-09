@@ -2,7 +2,7 @@
 
 namespace Xin\Auth\ThinkPHP\Providers;
 
-use Xin\Contracts\Auth\UserProvider as UserProviderContract;
+use Xin\Auth\Contracts\UserProvider as UserProviderContract;
 
 class ModelUserProvider implements UserProviderContract
 {
