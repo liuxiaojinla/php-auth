@@ -3,7 +3,7 @@
 namespace Xin\Auth\ThinkPHP\Providers;
 
 /**
- * @mixin \Xin\Contracts\Auth\UserProvider
+ * @mixin \Xin\Auth\Contracts\UserProvider
  */
 trait UserProviderHelpers
 {
