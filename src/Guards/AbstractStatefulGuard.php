@@ -3,6 +3,7 @@
 namespace Xin\Auth\Guards;
 
 use Xin\Auth\Contracts\StatefulGuard as StatefulGuardContract;
+use Xin\Auth\Exceptions\LoginException;
 
 abstract class AbstractStatefulGuard extends AbstractGuard implements StatefulGuardContract
 {
