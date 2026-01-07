@@ -1,0 +1,36 @@
+{
+  "name": "xin/auth",
+  "type": "library",
+  "description": "基于ThinkPHP8的用户身份验证和登录库，为应用程序提供安全的用户认证服务",
+  "authors": [
+    {
+      "name": "晋",
+      "email": "657306123@qq.com"
+    }
+  ],
+  "license": "Apache-2.0",
+  "require": {
+    "php": ">=7.1.9",
+    "xin/support": "^1.0",
+    "xin/capsule": "^1.0",
+    "firebase/php-jwt": "^6.11"
+  },
+  "autoload": {
+    "files": [
+      "src/helpers.php"
+    ],
+    "psr-4": {
+      "Xin\\Auth\\": "src/"
+    }
+  },
+  "extra": {
+    "think": {
+      "services": [
+        "Xin\\Auth\\AuthServiceProvider"
+      ],
+      "config": {
+        "auth": "config.php"
+      }
+    }
+  }
+}
